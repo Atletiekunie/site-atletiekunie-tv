@@ -17,7 +17,7 @@ RUN git config --global --add safe.directory /src && \
 RUN hugo --gc --minify
 
 # Runtime stage - Serve with nginx
-FROM nginx:1.31.10-alpine
+FROM nginx:1.31.11-alpine
 
 LABEL org.opencontainers.image.title="Atletiekunie TV"
 LABEL org.opencontainers.image.description="Atletiekunie TV Hugo site served by nginx"
